@@ -136,6 +136,6 @@ Install any missing dependencies, if prompted.
 
 Execute the notebook cells sequentially.
 
-👩‍💻 Project Type
+Project Type
 
 Academic Research Project
